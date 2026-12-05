@@ -1,6 +1,6 @@
 # Hey, I'm Ryan
 
-I'm a homeschool dad who builds with Grok. I use the same platforms for a family product and for volunteer work at a nonprofit chapter. I wanted this page to show both, on equal footing, because they put those tools to pretty different kinds of work.
+I'm a homeschool dad and Soldier who builds with Grok. I use the same platforms for a family product and for volunteer work at a nonprofit chapter. I wanted this page to show both, on equal footing, because they put those tools to pretty different kinds of work.
 
 ## Paddock & Pencil
 
