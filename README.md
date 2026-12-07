@@ -19,9 +19,21 @@ That includes:
 - Google Workspace account management for chapter officers.
 - Social posts drafted for the chapter's X, Facebook and Instagram accounts.
 
-## A team of about 37 Grok Bot agents
+## A leaner Grok Bot team
 
-One lead bot takes my requests and hands the work off to specialists. We have bots for websites, social posts, finance reports, inbox triage, usage watching, weekly memory backups and a decision queue. Every repeating job gets its own dedicated bot, which means that when something breaks, I know exactly where to look. I wrote down how the whole arrangement works in [grok-bot-team-playbook](https://github.com/rhyno-the-rhino/grok-bot-team-playbook).
+Alisa is the lead. She takes my requests and hands every job off to the specialist who owns that area. A scheduled job runs on that specialist. I don't give each repeating job its own bot anymore.
+
+- Nora handles team operations.
+- Sheila handles the chapter inbox.
+- Penny handles Paddock & Pencil.
+- Blue handles the car.
+- Vera handles security and privacy.
+- Taylor handles Army talent work.
+- Vita handles health.
+
+When I retire a bot, I archive it first, with a revival prompt so I can bring it back, and then I delete it. The team is smaller now, and it uses less.
+
+I keep the habits and copyable templates in [grok-bot-team-playbook](https://github.com/rhyno-the-rhino/grok-bot-team-playbook).
 
 ## A local AI setup on my home PC
 
